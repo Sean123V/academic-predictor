@@ -1,0 +1,28 @@
+=======================================================
+   THE MULTI-SUBJECT ACADEMIC PREDICTOR
+   HSC Software Engineering — Task 3
+=======================================================
+[DATA] Loaded 28 rows → 24 clean rows after wrangling.
+[FEATURES] X shape: (24, 3)  |  y shape: (24,)
+
+[MODEL] Training complete.
+        Coefficients : {'Maths_Advanced': np.float64(18.517), 'Physics': np.float64(-1.509), 'Modern_History': np.float64(-1.025)}
+        Intercept    : 73.500
+        RMSE (test)  : 3.27 marks
+
+[CV] 5-Fold Cross-Validation RMSE scores: [5.53 3.61 1.73 3.91 2.52]
+     Mean RMSE: 3.46  |  Std: 1.30
+
+[PREDICTION] Jack Jones | SoftEng_Advanced
+             Predicted Score : 75.3 / 100
+             Error Margin    : ± 3.3 marks
+
+[BIAS AUDIT] Group A-M RMSE: 3.27
+             Group N-Z: no samples
+[PLOT] Scatter plot saved.
+
+=======================================================
+  FINAL VERDICT: Jack Jones | Software Engineering
+  Predicted Score : 75 / 100
+  Error Margin    : ± 3.3 marks
+=======================================================

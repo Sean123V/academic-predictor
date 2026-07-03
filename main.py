@@ -195,7 +195,7 @@ class AcademicPredictor:
             ax.set_title(f"RMSE: {self.rmse:.2f}")
 
         plt.tight_layout()
-        plt.savefig("/home/claude/scatter_plot.png", dpi=150, bbox_inches='tight')
+        plt.savefig("scatter_plot.png", dpi=150, bbox_inches='tight')
         plt.close()
         print("[PLOT] Scatter plot saved.")
 
